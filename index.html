@@ -767,6 +767,67 @@
             color: var(--creme);
         }
 
+        .creator-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            margin-top: 26px;
+            padding: 13px 20px 13px 14px;
+            border-radius: 16px;
+            border: 1px solid rgba(210, 175, 128, 0.35);
+            background: rgba(247, 242, 232, 0.07);
+            color: var(--creme);
+            text-decoration: none;
+            transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .creator-phone:hover {
+            background: rgba(210, 175, 128, 0.18);
+            border-color: var(--tan);
+            transform: translateY(-2px);
+            box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+        }
+
+        .creator-phone-icon {
+            flex: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            background: var(--tan);
+            color: var(--chocolat-profond);
+            font-size: 1rem;
+        }
+
+        .creator-phone-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.3;
+            text-align: left;
+        }
+
+        .creator-phone-text small {
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: rgba(247, 242, 232, 0.72);
+        }
+
+        .creator-phone-text strong {
+            font-size: 1.08rem;
+            letter-spacing: 0.02em;
+            color: var(--creme);
+        }
+
+        .creator-phone-arrow {
+            margin-left: 6px;
+            color: var(--tan);
+            font-size: 0.85rem;
+            transition: transform 0.25s ease;
+        }
+
+        .creator-phone:hover .creator-phone-arrow { transform: translateX(4px); }
+
         /* ---------- Contact ---------- */
         .contact { background: var(--creme); }
 
@@ -1029,6 +1090,8 @@
             .timeline::before { left: 22px; }
             .timeline-point { left: 13px; }
             .float-card { display: none; }
+            .creator-phone { width: 100%; }
+            .creator-phone-arrow { margin-left: auto; }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -1333,6 +1396,15 @@
                     « Notre mission : redonner du temps aux enseignants pour qu'ils se concentrent sur ce qui compte
                     vraiment — l'enseignement. »
                 </blockquote>
+
+                <a class="creator-phone" href="tel:+25769460410" aria-label="Appeler ABASI Ahmad au +257 69 460 410 pour obtenir l'application AgentKosora">
+                    <span class="creator-phone-icon"><i class="fas fa-phone"></i></span>
+                    <span class="creator-phone-text">
+                        <small>Envie d'obtenir l'application ? Appelez le fondateur</small>
+                        <strong>+257 69 460 410</strong>
+                    </span>
+                    <i class="fas fa-arrow-right creator-phone-arrow" aria-hidden="true"></i>
+                </a>
             </div>
         </div>
     </section>
