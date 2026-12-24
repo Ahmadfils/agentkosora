@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agentkosora.app/sitemap.xml
+Sitemap: https://ahmadfils.github.io/agentkosora/sitemap.xml
